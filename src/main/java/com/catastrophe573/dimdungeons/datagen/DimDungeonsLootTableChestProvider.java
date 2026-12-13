@@ -501,7 +501,7 @@ public class DimDungeonsLootTableChestProvider implements LootTableSubProvider
                         add(LootItem.lootTableItem(Items.TOTEM_OF_UNDYING).setWeight(3).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 1)))).
                         add(LootItem.lootTableItem(Items.SHULKER_BOX).setWeight(3).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 1)))).
                         add(LootItem.lootTableItem(Items.GHAST_TEAR).setWeight(3).apply(SetItemCountFunction.setCount(UniformGenerator.between(3, 6)))).
-                        add(LootItem.lootTableItem(Items.HEAVY_CORE).setWeight(2).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 1)))).
+                        add(LootItem.lootTableItem(Items.DRIED_GHAST).setWeight(2).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 1)))).
                         add(LootItem.lootTableItem(Items.DIAMOND_BLOCK).setWeight(2).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 2)))).
                         add(LootItem.lootTableItem(Items.ENCHANTED_GOLDEN_APPLE).setWeight(3).apply(SetItemCountFunction.setCount(UniformGenerator.between(1, 1)))).
                         add(LootItem.lootTableItem(Items.ENCHANTED_BOOK).setWeight(4).apply(new SetEnchantmentsFunction.Builder().withEnchantment(enchants.getOrThrow(Enchantments.MENDING), ConstantValue.exactly(1.0F)))).
