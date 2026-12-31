@@ -94,10 +94,10 @@ public class DimDungeons
 		NeoForge.EVENT_BUS.register(eventHandler);
 		NeoForge.EVENT_BUS.addListener(PlayerDungeonEvents::onWorldTick);
 
-		container.registerConfig(ModConfig.Type.SERVER, DungeonConfig.SERVER_SPEC, "dimdungeons-server-r222.toml");
+		container.registerConfig(ModConfig.Type.SERVER, DungeonConfig.SERVER_SPEC, "dimdungeons-server-r230.toml");
 		container.registerConfig(ModConfig.Type.CLIENT, DungeonConfig.CLIENT_SPEC);
-		container.registerConfig(ModConfig.Type.COMMON, DungeonConfig.COMMON_SPEC, "dimdungeons-common-r222.toml");
-		container.registerConfig(ModConfig.Type.COMMON, DungeonConfig.ENEMIES_SPEC, "dimdungeons-enemies-r222.toml");
+		container.registerConfig(ModConfig.Type.COMMON, DungeonConfig.COMMON_SPEC, "dimdungeons-common-r230.toml");
+		container.registerConfig(ModConfig.Type.COMMON, DungeonConfig.ENEMIES_SPEC, "dimdungeons-enemies-r230.toml");
 	}
 
 	@SubscribeEvent
