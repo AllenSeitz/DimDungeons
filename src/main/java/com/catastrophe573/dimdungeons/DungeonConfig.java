@@ -1853,7 +1853,7 @@ public class DungeonConfig
 		/* enemy07 */ list.add(makeEnemyDef("minecraft:creeper", 	0.8, 1.2, 1.0, 1.0, "", "enemy.dimdungeons.enemy07", SOMETIMES_FAST));
 		/* enemy08 */ list.add(makeEnemyDef("minecraft:wither_skeleton", 1.0, 1.0, 1.0, 1.0, "", "enemy.dimdungeons.enemy08", RARELY_INVISIBLE));
 		/* enemy09 */ list.add(makeEnemyDef("minecraft:blaze", 		1.0, 1.4, 1.0, 1.0, "", "enemy.dimdungeons.enemy09"));
-		/* enemy10 */ list.add(makeEnemyDef("minecraft:ghast", 		2.0, 1.5, 1.0, 0.4, "", "enemy.dimdungeons.enemy10"));
+		/* enemy10 */ list.add(makeEnemyDef("minecraft:ghast", 		2.0, 1.1, 1.0, 0.4, "", "enemy.dimdungeons.enemy10"));
 		/* enemy11 */ list.add(makeEnemyDef("minecraft:vex", 		1.0, 1.0, 1.5, 1.4, "", "enemy.dimdungeons.enemy11", FIRE_IMMUNE));
 		/* enemy12 */ list.add(makeEnemyDef("minecraft:drowned", 	1.2, 1.1, 1.25, 1.0, TRIDENT, "enemy.dimdungeons.enemy12", FIRE_IMMUNE));
 		/* enemy13 */ list.add(makeEnemyDef("minecraft:wither_skeleton", 1.2, 1.4, 1.2, 1.0, DIAMOND_SWORD, "enemy.dimdungeons.enemy13", SOMETIMES_INVISIBLE));
