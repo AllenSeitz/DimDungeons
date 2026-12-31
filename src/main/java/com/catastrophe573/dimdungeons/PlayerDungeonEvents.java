@@ -11,6 +11,7 @@ import com.catastrophe573.dimdungeons.utils.CommandDimDungeons;
 import com.catastrophe573.dimdungeons.utils.DungeonUtils;
 import com.google.common.collect.Lists;
 
+import net.minecraft.client.Minecraft;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.Registries;
@@ -19,9 +20,12 @@ import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.LogicalSide;
+import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.neoforge.client.event.sound.PlaySoundEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 import net.neoforged.neoforge.event.level.block.BreakBlockEvent;
@@ -107,6 +111,42 @@ public class PlayerDungeonEvents
 			{
 				DungeonUtils.sendEntityHomeInBuildWorld(event.getEntity());
 				return;
+			}
+		}
+	}
+
+	@EventBusSubscriber(modid = DimDungeons.MOD_ID, value = Dist.CLIENT)
+	public class ClientSoundHandler
+	{
+		@SubscribeEvent
+		public static void onPlaySound(PlaySoundEvent event)
+		{
+			if (event.getSound() == null)
+			{
+				return;
+			}
+
+			// only affect sound effects in the dungeon dimension
+			if (Minecraft.getInstance().level != null && !Minecraft.getInstance().level.dimension().equals(DimDungeons.DUNGEON_DIMENSION))
+			{
+				return;
+			}
+
+			// remove some Ghast sounds
+			Identifier soundId = event.getSound().getIdentifier();
+			if ("minecraft".equals(soundId.getNamespace()) )
+			{
+				// completely remove scream and hurt, because they play constantly when a new level loads
+				// (some structures have ghasts close to walls)
+				if ( soundId.getPath().startsWith("entity.ghast.scream") || soundId.getPath().startsWith("entity.ghast.hurt") )
+				{
+					event.setSound(null);
+				}
+				if ( soundId.getPath().startsWith("entity.ghast.ambient") && Minecraft.getInstance().level.getRandom().nextLong() % 20L != 0L )
+				{
+					// remove 95% of ambient ghast noises
+					event.setSound(null);
+				}
 			}
 		}
 	}
