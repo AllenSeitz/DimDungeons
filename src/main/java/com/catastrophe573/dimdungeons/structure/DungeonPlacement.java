@@ -639,6 +639,18 @@ public class DungeonPlacement
 			String lootTable = "chest/chestloot_" + lootType + "_hard";
 			fillChestBelow(pos, Identifier.fromNamespaceAndPath(DimDungeons.MOD_ID, lootTable), world, rand);
 		}
+		else if ("ChestLoot1Here".equals(name) || "BarrelLoot1Here".equals(name))
+		{
+			String lootType = room.dungeonType == DungeonType.BASIC ? "basic" : "advanced";
+			String lootTable = "chest/chestloot_" + lootType + "_easy";
+			makeChestHere(pos, Identifier.fromNamespaceAndPath(DimDungeons.MOD_ID, lootTable), world, rand);
+		}
+		else if ("ChestLoot2Here".equals(name))
+		{
+			String lootType = room.dungeonType == DungeonType.BASIC ? "basic" : "advanced";
+			String lootTable = "chest/chestloot_" + lootType + "_hard";
+			makeChestHere(pos, Identifier.fromNamespaceAndPath(DimDungeons.MOD_ID, lootTable), world, rand);
+		}
 		else if ("ChestLootKit".equals(name))
 		{
 			String lootTable = "chest/kit_random";
@@ -964,6 +976,13 @@ public class DungeonPlacement
 		world.setBlock(pos, Blocks.AIR.defaultBlockState(), 2); // erase this data block
 		ResourceKey<LootTable> lootTableKey = ResourceKey.create(Registries.LOOT_TABLE, lootTable);
 		RandomizableContainer.setBlockEntityLootTable(world, rand, pos.below(), lootTableKey);
+	}
+
+	private static void makeChestHere(BlockPos pos, Identifier lootTable, LevelAccessor world, RandomSource rand)
+	{
+		world.setBlock(pos, Blocks.CHEST.defaultBlockState(), 2); // erase this data block and make it a chest
+		ResourceKey<LootTable> lootTableKey = ResourceKey.create(Registries.LOOT_TABLE, lootTable);
+		RandomizableContainer.setBlockEntityLootTable(world, rand, pos, lootTableKey);
 	}
 
 	// I was originally thinking that this would contain direct hints about the dungeon, but that would involve a post generation step
