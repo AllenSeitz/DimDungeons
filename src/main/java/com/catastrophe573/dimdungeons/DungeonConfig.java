@@ -1859,7 +1859,7 @@ public class DungeonConfig
 		/* enemy13 */ list.add(makeEnemyDef("minecraft:wither_skeleton", 1.2, 1.4, 1.2, 1.0, DIAMOND_SWORD, "enemy.dimdungeons.enemy13", SOMETIMES_INVISIBLE));
 		/* enemy14 */ list.add(makeEnemyDef("minecraft:hoglin", 	1.0, 1.2, 1.0, 1.0, "", "enemy.dimdungeons.enemy14", JUMP_BOOST, FIRE_IMMUNE));
 		/* enemy15 */ list.add(makeEnemyDef("minecraft:vindicator", 1.0, 1.2, 1.0, 1.0, "", "enemy.dimdungeons.enemy15", SOMETIMES_STRENGTH, FIRE_IMMUNE));
-		/* enemy16 */ list.add(makeEnemyDef("minecraft:witch", 		1.0, 1.2, 1.0, 1.0, "", "enemy.dimdungeons.enemy16", SOMETIMES_INVISIBLE, FIRE_IMMUNE));
+		/* enemy16 */ list.add(makeEnemyDef("minecraft:witch", 		1.0, 1.2, 1.0, 1.0, "", "enemy.dimdungeons.enemy16", FIRE_IMMUNE));
 		/* enemy17 */ list.add(makeEnemyDef("minecraft:blaze", 		1.5, 1.4, 1.0, 1.0, "", "enemy.dimdungeons.enemy17", SOMETIMES_INVISIBLE));
 		/* enemy18 */ list.add(makeEnemyDef("minecraft:piglin_brute", 0.8, 1.0, 1.0, 1.0, DIAMOND_AXE, "enemy.dimdungeons.enemy18", FIRE_IMMUNE));
 		/* enemy19 */ list.add(makeEnemyDef("minecraft:magma_cube", 1.0, 2.0, 2.0, 1.5, "", "enemy.dimdungeons.enemy19"));
