@@ -1,0 +1,12 @@
+{
+    "name": "Version 230",
+    "icon": "minecraft:book",
+    "category": "dimdungeons:patch_notes",	
+	"sortnum": 230,
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(li)MAJOR ROOM REFRESH. $(li)All rooms have changed! $(li)50 new rooms added. $(li)Ambient music added. $(li)New configurable enemies per dungeon! $(li)JEI compat returns. $(li)Time now passes in the personal dimension."
+        }		
+    ]
+}

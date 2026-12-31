@@ -1,6 +1,6 @@
 {
 	"name": "Portal Keys",
-	"icon": "dimdungeons:textures/item/item_key_level1.png",
+	"icon": "dimdungeons:textures/item/item_portal_key_001.png",
 	"category": "dimdungeons:keys",
 	"sortnum": 2,
 	"pages": [
@@ -10,7 +10,7 @@
 		},
 		{
 			"type":   "crafting",
-			"recipe": "dimdungeons:recipe_item_blank_key",
+			"recipe": "dimdungeons:item_portal_key",
 			"text":   "This creates a blank key."
 		},
 		{

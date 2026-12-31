@@ -11,7 +11,7 @@
 		},
 		{
 			"type":   "crafting",
-			"recipe": "dimdungeons:recipe_item_homeward_pearl",
+			"recipe": "dimdungeons:item_homeward_pearl",
 			"text":   "Crafting Homeward Pearls is a good use for unwanted keys!"
 		}
 	]

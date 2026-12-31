@@ -10,12 +10,12 @@
 		},
 		{
 			"type": "crafting",
-			"recipe": "dimdungeons:recipe_block_gilded_portal",
+			"recipe": "dimdungeons:block_gilded_portal",
 			"text": "First craft three gilded portal blocks"
 		},
 		{
 			"type": "crafting",
-			"recipe": "dimdungeons:recipe_block_portal_keyhole",
+			"recipe": "dimdungeons:block_portal_keyhole",
 			"text": "Then use one to craft a portal keyhole block"
 		},
 		{

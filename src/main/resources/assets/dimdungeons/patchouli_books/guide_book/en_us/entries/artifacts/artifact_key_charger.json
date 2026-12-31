@@ -1,5 +1,5 @@
 {
-	"name": "Key Enscribing Station",
+	"name": "Key Inscribing Station",
 	"icon": "dimdungeons:block_key_charger",
 	"category": "dimdungeons:artifacts",
 	"sortnum": 20,
@@ -8,7 +8,7 @@
 		{
 			"type": "spotlight",
 			"item": "dimdungeons:block_key_charger",
-			"text": "You've found a portable $(bold)Key Enscribing Station!$() This block will allow you to activate blank portal keys the same as an End Portal Frame would. However, it may have a limited number of uses and can break."
+			"text": "You've found a portable $(bold)Key Inscribing Station!$() This block will allow you to activate blank portal keys the same as an End Portal Frame would. However, it may have a limited number of uses and can break."
 		},
 		{
 			"type": "text",

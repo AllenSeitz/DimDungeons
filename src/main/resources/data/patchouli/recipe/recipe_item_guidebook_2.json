@@ -7,17 +7,14 @@
   ],	
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:book"
-    },
-    {
-      "item": "minecraft:chiseled_stone_bricks"
-    }
+    "minecraft:book",
+    "minecraft:chiseled_stone_bricks"
   ],
   "result": {
+    "count": 1,
     "id": "patchouli:guide_book",
     "components": {
       "patchouli:book": "dimdungeons:guide_book"
-    }
-  }
+    }	
+  } 
 }
